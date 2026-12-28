@@ -8,7 +8,7 @@
 
 - ⚡ Fun fact **I love automotive racing!**
 
-- 📄 Know about my experiences **[on my resume.](https://drive.google.com/file/d/1p0o0gcKo7VMW7sH0ScoH1K8EgSH-OhON/view?usp=sharing)**
+- 📄 Know about my experiences **[on my resume.](https://drive.google.com/file/d/1JH5E6BZ6FJbWAQUyebfh-eFjTYs-qNvT/view?usp=sharing)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
