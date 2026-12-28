@@ -2,10 +2,6 @@
 
 ### A Firmware Engineer @ IBM
 
-- 🔭 I'm currently working on **PrivacyGuard, a zero-trust policy-as-code control plane enforcing privacy, DLP, and capability gating for AI agent ecosystems.**
-
-- 🌱 I'm currently learning **TypeScript and Rust**
-
 - 👯 I'm looking to collaborate on **open source projects, preferably centering around agentic AI security or general AI security.**
 
 - 💬 Ask me about **Python, SQL, Machine Learning, or AI Agents**
